@@ -18,3 +18,21 @@ We selected this project because anomaly detection is an important application o
 We are interested in understanding how machine learning can identify abnormal patterns in data and how different evaluation methods affect the accuracy of anomaly detection systems.
 
 Through this project, we aim to gain practical knowledge of time-series analysis, machine learning, and model evaluation while developing a useful solution for detecting unusual system behaviour.
+
+# Proposed Methodology
+
+We plan to solve this problem using the following steps:
+
+1. Dataset Collection: Collect multivariate time-series telemetry data from publicly available datasets such as AIOps KPI or SWaT and WADI datasets.
+
+2. Data Preprocessing: Clean the dataset, handle missing values, and prepare the data for analysis.
+
+3. Exploratory Data Analysis: Study the data and identify patterns, trends, and unusual behaviour.
+
+4. Model Development: Apply anomaly detection techniques using machine learning and deep learning models, such as PyOD-based methods, LSTM Autoencoder, and Transformer-based detectors.
+
+5. Model Evaluation: Evaluate the models using appropriate time-series metrics. Compare point-adjusted and unadjusted scores and include a random baseline.
+
+6. Result Analysis: Analyse the model performance and measure the number of alerts generated per day to understand the possibility of false alerts.
+
+7. Visualization: Present the detected anomalies and model evaluation results using graphs and visualizations.
