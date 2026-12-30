@@ -19,25 +19,25 @@ We are interested in understanding how machine learning can identify abnormal pa
 
 Through this project, we aim to gain practical knowledge of time-series analysis, machine learning, and model evaluation while developing a useful solution for detecting unusual system behaviour.
 
-# Proposed Methodology
+# Technological Stack
 
-We plan to solve this problem using the following steps:
+- Programming Language: Python
+- Machine Learning: PyOD, Merlion / TODS
+- Deep Learning: PyTorch
+- Models: LSTM Autoencoder, Transformer
+- Streaming Processing: River
+- Data Processing: Pandas, NumPy
+- Visualization: Matplotlib
+- Development Tools: Jupyter Notebook, Google Colab, GitHub
 
-1. Dataset Collection: Collect multivariate time-series telemetry data from publicly available datasets such as AIOps KPI or SWaT and WADI datasets.
-
-2. Data Preprocessing: Clean the dataset, handle missing values, and prepare the data for analysis.
-
-3. Exploratory Data Analysis: Study the data and identify patterns, trends, and unusual behaviour.
-
-4. Model Development: Apply anomaly detection techniques using machine learning and deep learning models, such as PyOD-based methods, LSTM Autoencoder, and Transformer-based detectors.
-
-5. Model Evaluation: Evaluate the models using appropriate time-series metrics. Compare point-adjusted and unadjusted scores and include a random baseline.
-
-6. Result Analysis: Analyse the model performance and measure the number of alerts generated per day to understand the possibility of false alerts.
-
-7. Visualization: Present the detected anomalies and model evaluation results using graphs and visualizations.
-
-
+# Expected Outcomes
+1. Develop a system to detect anomalies in multivariate time-series data.
+2. Identify unusual patterns in server and industrial telemetry.
+3. Compare different machine learning and deep learning models.
+4. Evaluate models using point-adjusted and unadjusted metrics.
+5. Visualize detected anomalies and analyse false alerts.
+6. Improve the reliability of anomaly detection.
+   
 # Research Papers and References
 
 1. Towards a Rigorous Evaluation of Time-Series Anomaly Detection (2022)
