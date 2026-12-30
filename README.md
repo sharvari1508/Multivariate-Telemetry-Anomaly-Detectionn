@@ -36,3 +36,13 @@ We plan to solve this problem using the following steps:
 6. Result Analysis: Analyse the model performance and measure the number of alerts generated per day to understand the possibility of false alerts.
 
 7. Visualization: Present the detected anomalies and model evaluation results using graphs and visualizations.
+
+
+# Research Papers and References
+
+1. Towards a Rigorous Evaluation of Time-Series Anomaly Detection (2022)
+Authors: Siwon Kim, Kukjin Choi, Hyun-Soo Choi, Byunghan Lee and Sungroh Yoon.
+Research Paper: https://arxiv.org/abs/2109.05257
+2. Constructing Large-Scale Real-World Benchmark Datasets for AIOps (2022)
+Authors: Zeyan Li and colleagues.
+Research Paper: https://arxiv.org/abs/2208.03938
