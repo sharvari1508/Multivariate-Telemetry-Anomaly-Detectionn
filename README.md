@@ -46,3 +46,16 @@ Research Paper: https://arxiv.org/abs/2109.05257
 2. Constructing Large-Scale Real-World Benchmark Datasets for AIOps (2022)
 Authors: Zeyan Li and colleagues.
 Research Paper: https://arxiv.org/abs/2208.03938
+
+# Dataset References
+1. AIOps KPI Anomaly Detection Dataset
+https://github.com/NetManAIOps/KPI-Anomaly-Detection
+
+2. SWaT (Secure Water Treatment) Dataset
+https://www.sutd.edu.sg/itrust/itrust-labs/datasets/dataset-characteristics/swat/
+
+3. WADI (Water Distribution) Dataset
+https://www.sutd.edu.sg/itrust/itrust-labs/datasets/dataset-characteristics/wadi/
+
+4. Numenta Anomaly Benchmark (NAB)
+https://github.com/numenta/NAB
